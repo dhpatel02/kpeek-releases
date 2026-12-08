@@ -709,6 +709,30 @@
                        length="7745646"
                        type="application/octet-stream"/>
         </item>
+        <item>
+            <title>KPeek 2.1.0</title>
+            <pubDate>Tue, 08 Dec 2026 11:49:28 -0500</pubDate>
+            <sparkle:version>2.1.0</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>What's New in KPeek 2.1</h2>
+                Send many messages at once: the Message Producer has a new <b>Batch</b> mode.
+                <h3>New</h3>
+                <ul>
+                <li><b>Drop files to send them</b> — drag one file, several, or a whole folder onto the Message Producer and every message in them is staged for sending. Add Files and Paste do the same from disk and the clipboard.</li>
+                <li><b>Reads the common formats</b> — JSON arrays, JSON Lines and plain text with one message per line are detected per file, or you can choose how each file is split.</li>
+                <li><b>Type messages one at a time</b> — Add Message opens a composer for typing or pasting messages one by one, each with its own key and headers. ⌘↩ adds the message and clears the value for the next.</li>
+                <li><b>Replay a Message Viewer export</b> — objects shaped like <code>{"key", "value", "headers", "partition"}</code> set each message's own key, headers and partition, so an exported file can be dropped straight back in.</li>
+                <li><b>Keyed lines</b> — pick a key separator to send <code>key&lt;TAB&gt;value</code> lines, as <code>kafka-console-producer</code> does.</li>
+                <li><b>See it before you send it</b> — a preview lists the staged messages, and sending shows live progress with a Stop button and a delivered and failed count at the end. One bad message no longer stops the rest.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/dhpatel02/kpeek-releases/releases/download/v2.1.0/KPeek.zip"
+                       sparkle:edSignature="ZT5edIwhmHMhQ/bmX2clh31oGU5wlE4mkrS3Z8a8zCSs0aqgl19UzCLiHTbC1xVeGr7ANFEMBBKjwADTCmIUCg=="
+                       length="7932126"
+                       type="application/octet-stream"/>
+        </item>
         <!-- APPCAST_ITEMS -->
     </channel>
 </rss>
